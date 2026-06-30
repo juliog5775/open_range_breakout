@@ -1,7 +1,7 @@
 """
 ════════════════════════════════════════════════════════════════
  ESTRATEGIA: Opening Range Breakout (ORB) con filtro de tendencia
- PROGRAMA:   IEB — Programa Ejecutivo de Trading Cuantitativo
+ PROGRAMA:   IEB — Programa Trading Cuantitativo
  ────────────────────────────────────────────────────────────────
  LÓGICA:
    1. Calcular el rango de los primeros 30 min de sesión (09:30–10:00)
@@ -14,7 +14,7 @@
    6. Take Profit: 2× amplitud del rango (R:R = 1:2)
    7. Cierre forzado: 15:30 ET si no se tocó TP ni SL
  ────────────────────────────────────────────────────────────────
- SUPUESTOS (realistas para el tribunal):
+ SUPUESTOS (realistas):
    - Comisiones: $0.01 por acción por lado (=$0.02 round-trip)
    - Slippage:   0.05% del precio de entrada por lado
    - Fill:       al cierre de la vela de ruptura (no look-ahead)
